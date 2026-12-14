@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تبدیل دما | Temperature Converter</title>
+
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <section class="converter-card">
+
+            <header class="header">
+                <div class="icon">🌡️</div>
+
+                <div>
+                    <span class="eyebrow">ابزار تبدیل</span>
+                    <h1>تبدیل دما</h1>
+                    <p>مقدار دما را وارد کنید و واحد موردنظر را انتخاب کنید.</p>
+                </div>
+            </header>
+
+
+            <div class="converter">
+
+                <!-- مقدار ورودی -->
+                <div class="field">
+                    <label for="temperature">دما</label>
+
+                    <div class="input-wrapper">
+                        <input type="number" id="temperature" placeholder="مثلاً 25" autocomplete="off">
+
+                        <select id="fromUnit">
+                            <option value="celsius">سلسیوس</option>
+                            <option value="fahrenheit">فارنهایت</option>
+                            <option value="kelvin">کلوین</option>
+                        </select>
+                    </div>
+                </div>
+
+
+                <!-- دکمه جابه‌جایی -->
+                <button class="swap-button" id="swapButton" type="button" aria-label="جابه‌جایی واحدها">
+                    ↕
+                </button>
+
+
+                <!-- نتیجه -->
+                <div class="field">
+                    <label for="result">نتیجه</label>
+
+                    <div class="input-wrapper result-wrapper">
+                        <input type="text" id="result" placeholder="نتیجه" readonly>
+
+                        <select id="toUnit">
+                            <option value="fahrenheit">فارنهایت</option>
+                            <option value="celsius">سلسیوس</option>
+                            <option value="kelvin">کلوین</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- فرمول -->
+            <div class="formula-box">
+                <span class="formula-label">فرمول تبدیل</span>
+
+                <div id="formula">
+                    برای مشاهده فرمول، یک مقدار وارد کنید.
+                </div>
+            </div>
+
+    </main>
+
+    <script src="JS/script.js"></script>
+</body>
+
+</html>
